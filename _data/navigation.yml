@@ -1,0 +1,24 @@
+# main links
+main:
+  - title: "Me"
+    url: /me/
+  # - title: "Classes"
+  #   url: /classes/
+  - title: "MyFinal"
+    url: /MyFinal/
+  - title: "Links"
+    url: /links/
+  - title: "Hobbies"
+    url: /hobbies/  
+  - title: "Gallery"
+    url: /gallery/
+  - title: "Blog"
+    url: /blog/
+  # - title: "About"
+  #   url: https://mmistakes.github.io/minimal-mistakes/about/
+  # - title: "Sample Posts"
+  #   url: /year-archive/
+  # - title: "Sample Collections"
+  #   url: /collection-archive/
+  # - title: "Sitemap"
+  #   url: /sitemap/
